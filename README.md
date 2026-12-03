@@ -1,4 +1,3 @@
-<!-- Elegant Lavender Developer Profile -->
 
 <div align="center">
 
@@ -61,15 +60,11 @@
 
 ---
 
-## 📈 GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=C084FC&icon_color=F472B6" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="70%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=deeksha-devhub&theme=tokyonight&hide_border=true" width="80%"/>
 
 </div>
 
@@ -79,11 +74,11 @@
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="www.linkedin.com/in/deeksha-m-m-81593a3a9">
 <img src="https://img.shields.io/badge/LinkedIn-C084FC?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="YOUR_GITHUB_URL">
+<a href="https://github.com/">
 <img src="https://img.shields.io/badge/GitHub-9D70C8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
