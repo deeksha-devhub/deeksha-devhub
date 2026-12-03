@@ -13,15 +13,15 @@
 
 ---
 
-## 🎀 About Me
+## 🌷 About Me
 
-- 🎓 Computer Science Engineering Student
-- 💻 Interested in Java Development
-- 🌱 Learning Spring Boot, SQL and JavaScript
-- 🤖 Exploring AI/ML and intelligent applications
-- 🚀 Enjoy building practical software projects
-- ✨ Believe in continuous learning and improvement
+I'm a Computer Science Engineering student passionate about software development and problem-solving.
 
+Currently focusing on Java, backend development, and building practical applications while exploring AI-powered technologies.
+
+I enjoy learning new technologies, experimenting with ideas, and turning concepts into working projects.
+
+**Focus Areas:** Java • Backend Development • Full Stack • AI/ML
 ---
 
 ## 💜 My Tech Stack
